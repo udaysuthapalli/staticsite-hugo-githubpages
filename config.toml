@@ -1,0 +1,6 @@
+baseURL = "https://udaysuthapalli.github.io/staticsite-hugo-githubpages"
+languageCode = "en-us"
+title = "Hello Hugo"
+
+[params]
+  author = "udaysuthapalli"
